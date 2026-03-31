@@ -1,0 +1,47 @@
+* {
+    margin: 0px; 
+    padding: 0px;
+}
+
+#logo{
+  width: 100px;
+}
+
+#navBar{
+  display: flex;
+  flex-wrap: wrap;
+  border-bottom: 2px solid black;
+}
+
+#linkBar{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: calc(100% - 100px);
+  height: 50px;
+  color: #214381;
+  background-color: red;
+}
+
+#test{
+  font-family: 'skaut';
+  font-weight: bold;
+}
+
+#mainImage{
+  width: 100%;
+  filter: brightness(0.5); /* Ztmaví obrázek o 50 % */
+}
+
+@font-face {
+  font-family: 'skaut';
+  src: url(fonts/quickSand/Quicksand-Bold.ttf);
+  font-weight: bold;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'skaut';
+  src: url(fonts/quickSand/Quicksand-Regular.ttf);
+  font-weight: normal;
+  font-style: normal;
+}
