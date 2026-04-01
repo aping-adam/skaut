@@ -1,0 +1,45 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+#pageDescription{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+#pageDescription p{
+    color: #214381;
+    font-family: 'skaut';
+    font-weight: bold;
+    font-size: clamp(1rem, 2vw, 1.5rem);
+    padding: 20px;
+}
+
+#homepage{
+    height: 50px;
+    width: 150px;
+    background-color: white;
+    border: 3px solid #f7b000;
+    border-radius: 5px;
+    font-family: 'skaut';
+    font-weight: bold;
+}
+#homepage:hover{
+    color: #214381;
+    cursor: pointer;
+}
+
+@font-face {
+  font-family: 'skaut';
+  src: url(../fonts/quickSand/Quicksand-Bold.ttf);
+  font-weight: bold;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'skaut';
+  src: url(../fonts/quickSand/Quicksand-Regular.ttf);
+  font-weight: normal;
+  font-style: normal;
+}

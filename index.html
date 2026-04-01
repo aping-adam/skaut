@@ -7,13 +7,81 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div id="navBar">
-        <img id="logo" src="images/skautRy.png">
-        <div id="linkBar">
-            <p id="test">TEST - test</p>
+    <div id="imageHolder">
+        <div id="navBar">
+            <div id="logoHolder">
+                <img id="logo" src="images/skautRy.png">
+            </div>
+            <hr id="barSeparator">
+            <div id="linkBar">
+                <a href="https://www.facebook.com/SkautRymarov/">Facebook</a>
+                <a href="https://www.instagram.com/skauti_rymarov/">Instagram</a>
+                <a href="https://www.skaut.cz/oddil/14675/">Skaut.cz</a>
+            </div>
+            <div id="underLinkBar">
+                <a href="gallery/">Galerie</a>
+                <a>Info</a>
+            </div>
+        </div>
+        <div id="imageContainer">
+            <img src="images/DSC_0399edited2.jpg">
+        </div>
+        <div>
+            <p id="welcomeMessage">
+                Výtejte na naši neoficiální skautské stránce, <br>
+                můžete zde nahlédnout do života skautů z Rýmařova a <br>
+                zjistit co všechno skauting zahrnuje, také je možné <br>
+                si zjistit kdy a kde je navštívit a po případě se i přidat k družině a zahájit život skauta.
+            </p>
+            <button id="imageButton" onclick="document.getElementById('comeToUs').scrollIntoView({ behavior: 'smooth' })">Zůčastnit se!</button>
         </div>
     </div>
-    <img id="mainImage" src="images/DSC_0399edited2.jpg">
+
+    <div id="startOfContainer">
+        <div id="startOf">
+            <p class="textHeader">Kdy a jak se dostal k nám do ČR?</p>
+            <p class="regularText">
+                - První nápad o skautingu ve světě přinesl britský generál Robert Baden-Powell,
+                1907 uspořádal tábor na ostrově Brownsea a v následujícím roce vydal knihu: <i>Scouting for boys</i> (skauting pro kluky).<br>
+                - 1911 středoškolák Antonín Benjamin Svojsík odjel do Anglie studovat koncept skautingu,
+                stejně jako Robert, tak následující rok vydal knihu nesoucí název: <i>Základy junáctví</i>, a
+                uspořádal první skautský tábor u hradu Lipnice. Díky knize dodnes přezdíváme českému skautingu "junák".
+            </p>
+        </div>
+        <div id="ASHolder">
+            <img src="images/antoninSvojsik.jpg" id="antoninSvojsik">
+        </div>
+    </div>
+    <div id="skautVsPioneerContainer">
+        <div id="handsContainer">
+            <img id="hands" src="images/pozdrav.png">
+        </div>
+        <div id="skautVsPioneer">
+            <p class="textHeader">A jak se liší pijonýři oproti skautům?</p>
+            <p class="regularText">
+                Skauti a pijonýři jsou velmi odlišné skupiny. Mezitím co skauti jsou politicky nestranní,
+                tak pijonýři byli jako příprava do KSČ. Skauti také donášeli za 2. světové války dopisy
+                a byli naháněni gestapem a zakázaní komunisty i nacisty. Zajímaé je že byl 3x zakázán a 
+                následně 3x obnoven i přes sílu totalitních režimů.
+            </p>
+        </div>
+    </div>
+
+    <div id="comeToUsContainer">
+        <div id="comeToUs">
+            <p id="comeToUsHeader">Přidej se k nám co nejdříve!!</p>
+            <hr id="CTSSeparator">
+            <div>
+                <p>chlapci a dívky 6-10 let (benjamínci)</p> <!-- jeste upravit na aktualni informace-->
+                <p>pátek, 16:00 - 18:00</p>
+            </div>
+            <hr class="timeSeparator">
+            <div>
+                <p>chlapci a dívky 11-15 let (skauti)</p>
+                <p>úterý, 16:00 - 18:00</p>
+            </div>
+        </div>
+    </div>
 </body>
 <script src="script.js"></script>
 </html>
