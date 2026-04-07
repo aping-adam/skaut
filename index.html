@@ -20,7 +20,7 @@
             </div>
             <div id="underLinkBar">
                 <a href="gallery/">Galerie</a>
-                <a>Info</a>
+                <a onclick="document.getElementById('info').scrollIntoView({ behavior: 'smooth' })">Info</a>
             </div>
         </div>
         <div id="imageContainer">
@@ -33,7 +33,7 @@
                 zjistit co všechno skauting zahrnuje, také je možné <br>
                 si zjistit kdy a kde je navštívit a po případě se i přidat k družině a zahájit život skauta.
             </p>
-            <button id="imageButton" onclick="document.getElementById('comeToUs').scrollIntoView({ behavior: 'smooth' })">Zůčastnit se!</button>
+            <button id="imageButton" onclick="document.getElementById('comeToUsTable').scrollIntoView({ behavior: 'smooth' })">Zůčastnit se!</button>
         </div>
     </div>
 
@@ -66,21 +66,39 @@
             </p>
         </div>
     </div>
+    <div style="display: flex; justify-content: center; margin-top: 100px;">
+        <p id="comeToUsHeader"><b>Přidej se k nám co nejdříve!!</b><br> (pro vice informací přejeďtě přes políčka)</p>
+    </div>
+    <div style="display: flex; justify-content: center;">
+        <table id="comeToUsTable">
+            <thead>
+                <tr>
+                    <th>Skupina (od - do, let)</th>
+                    <th>den</th>
+                    <th>od - do</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td id="benja">Benjamínci (6-10)</td>
+                    <td>pátek</td>
+                    <td>16:00 - 18:00</td>
+                </tr>
+                <tr>
+                    <td id="skaut">Skauti/Skautky (10-15)</td>
+                    <td>pondělí</td>
+                    <td>16:00 - 18:00</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
 
-    <div id="comeToUsContainer">
-        <div id="comeToUs">
-            <p id="comeToUsHeader">Přidej se k nám co nejdříve!!</p>
-            <hr id="CTSSeparator">
-            <div>
-                <p>chlapci a dívky 6-10 let (benjamínci)</p> <!-- jeste upravit na aktualni informace-->
-                <p>pátek, 16:00 - 18:00</p>
-            </div>
-            <hr class="timeSeparator">
-            <div>
-                <p>chlapci a dívky 11-15 let (skauti)</p>
-                <p>úterý, 16:00 - 18:00</p>
-            </div>
-        </div>
+    <hr id="infoSeparator">
+    <div id="info">
+        <h4>Informace:</h4>
+        <p>Poloha chaty: xxx</p>
+        <p>Vedouci: Sabina xxx - tel. xxx</p>
+        <p>Vedouci: Lenka xxx - tel. xxx</p>
     </div>
 </body>
 <script src="script.js"></script>
