@@ -1,315 +1,178 @@
 * {
-    margin: 0px; 
-    padding: 0px;
+    padding: 0;
+    margin: 0;
 }
 
+/*  Colours:
+    #3779ba - svetle modra
+    #214381 - tmave modra
+    #f7b000 - oranzova
+    #FAFAFA - studene bila / pozadi stranky
+*/
 
-
-#logoHolder{
-  display: flex;
-  justify-content: center;
-  width: 100%;
-}
-#logo{
-  width: 100px;
-}
-
-#navBar{
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  flex-grow: 1;
-}
-
-#linkBar{
-  display: flex;
-  align-items: center;
-  justify-content: space-evenly;
-  width: 100%;
-  height: 50px;
-  font-family: 'skautbold';
-  font-weight: bold;
-}
-#linkBar a{
-  color: #214381;
-  text-decoration: none;
-  font-size: 20px;
-}
-#linkBar a:hover{
-  color:#f7b000;
-}
-
-#barSeparator{
-  border: 0;
-  height: 1px;
-  background-color: #ccc;
-  width: calc(100% - 100px); 
-  margin: 7px auto;
-}
-
-#underLinkBar{
-  display: flex;
-  align-items: center;
-  justify-content: space-evenly;
-  width: 100%;
-  height: 50px;
-  font-family: 'skautbold';
-  font-weight: bold;
-}
-#underLinkBar a{
-  color: #214381;
-  text-decoration: none;
-  font-size: 20px;
-  cursor: pointer;
-}
-#underLinkBar a:hover{
-  color:#f7b000;
-}
-
-#imageHolder{
-  position: relative;
-  width: 100%;
-}
-
-#imageConatiner{
-  position: relative;
-  display: inline-block;
-  list-style: 0;
-}
-#imageContainer::after{
-  content: "";
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  right: 0;
-  height: 120px;
-  background: linear-gradient(to bottom, rgba(255, 255, 255, 0), white);
-}
-#imageContainer img{
-  width: 100%;
-  filter: brightness(0.5); /* Ztmaví obrázek o 50 % */
-  display: block;
-}
-
-#welcomeMessage{
-  position: absolute;
-  top: 35%;
-  left: 5%;
-  color: white;
-  font-family: sans-serif;
-  font-weight: 500;
-  font-size: clamp(1rem, 2vw, 1.5rem);
-}
-#imageButton{
-  width: 20%;
-  height: auto;
-  padding: 10px;
-  position: absolute;
-  right: 20%;
-  top: 60%;
-  color: #214381;
-  background-color: white;
-  border: 3px solid #f7b000;
-  border-radius: 5px;
-  font-size: clamp(0.60rem, 2vw, 1.5rem);
-  font-weight: bold;
-  font-family: 'skautbold';
-  text-align: center;
-}
-#imageButton:hover{
-  color:#f7b000;
-  cursor: pointer;
-}
-#imageButton:active{
-  color: #3779ba;
-}
-
-#startOfContainer{
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-}
-#startOf{
-  width: 600px;
-  padding: 15px;
-  margin-top: 10px;
-  margin-left: 20px;
-  margin-bottom: 20px;
-  border-top: 2px solid #3779ba;
-  border-bottom: 2px solid #3779ba;
-  border-left: 2px solid #3779ba;
-  border-radius: 10px;
-}
-.textHeader{
-  color: #214381;
-  font-family: 'skaut';
-  font-weight: bold;
-}
-.regularText{
-  font-family: 'skaut';
-  margin-left: 15px;
-}
-
-#ASHolder{
-  display: flex;
-  justify-content: center;
-  width: calc(100% - 700px);
-}
-#antoninSvojsik{
-  width: auto;
-  height: 150px;
-  padding: 0;
-}
-
-#handsContainer{
-  display: flex;
-  justify-content: center;
-  width: calc(100% - 700px);
-}
-#hands{
-  height: 150px;
-}
-#skautVsPioneerContainer{
-  display: flex;
-  align-items: center;
-  justify-content: flex-end;
-}
-#skautVsPioneer{
-  width: 600px;
-  padding: 15px;
-  margin-top: 20px;
-  margin-right: 20px;
-  border-top: 2px solid #3779ba;
-  border-bottom: 2px solid #3779ba;
-  border-right: 2px solid #3779ba;
-  border-radius: 10px;
-}
-
-#comeToUsHeader{
-  display: inline-block;
-  padding: 10px;
-  text-align: center;
-  font-family: 'skaut';
-  font-weight: medium;
-  border: 1px solid #f7b000;
-  border-radius: 20px;
-}
-
-table {
-  width: 400px;           /* Tabulka se roztáhne na celou šířku */
-  border-collapse: collapse; /* Zruší mezery mezi rámečky */
-  margin: 20px 0;        /* Mezera kolem tabulky */
-  font-family: 'skaut';
-}
-
-th, td {
-  border: 1px solid #ddd; /* Šedý rámeček */
-  padding: 12px;         /* Vnitřní odsazení textu od okrajů */
-  text-align: center;      /* Zarovnání textu doleva */
-}
-
-th {
-  background-color: #3779ba; /* Zelené pozadí hlavičky */
-  color: white;              /* Bílý text v hlavičce */
-}
-
-.group{
-  font-family: 'skaut';
-}
-
-#benja{
-  position: relative;
-  -webkit-user-select: none;
-  -ms-user-select: none;
-  user-select: none;
-}
-#benja::after{
-  content: "Vedoucí: tkanička";
-  position: absolute;
-
-  top: 50px;
-  left: 30px;
-
-  width: 100px;
-  height: 50px;
-  border: 1px solid #f7b000;
-  border-radius: 10px;
-  background-color: #ffffff;
-  z-index: 10;
-  display: none;
-}
-#benja:hover{
-  background-color: #ddd;
-  display: block;
-}
-#benja:hover::after{
-  display: block;
-}
-
-#skaut{
-  position: relative;
-  -webkit-user-select: none;
-  -ms-user-select: none;
-  user-select: none;
-}
-#skaut::after{
-  content: "Vedoucí: citron";
-  position: absolute;
-
-  top: 50px;
-  left: 30px;
-
-  width: 100px;
-  height: 50px;
-  border: 1px solid #f7b000;
-  border-radius: 10px;
-  background-color: #ffffff;
-  z-index: 10;
-  display: none;
-}
-#skaut:hover{
-  background-color: #ddd;
-  display: block;
-}
-#skaut:hover::after{
-  display: block;
-}
-
-#infoSeparator{
-  border: 0;
-  height: 1px;
-  background-color: #ccc;
-  width: calc(100% - 100px); 
-  margin: 5px auto;
-  margin-top: 20px;
+header{
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    grid-template-rows: auto 110px;
+    grid-template-areas: 
+    "info info"
+    "image links";
 }
 #info{
-  margin-top: 30px;
-  margin-bottom: 30px;
-}
-#info h4{
-  font-family: 'skautbold';
-  padding-left: 20px;
+    grid-area: info;
+    font-family: skaut;
 }
 #info p{
-  padding-left: 40px;
-  font-family: 'skaut';
+    font-size: 20px;
+    margin: 20px;
+}
+#name{
+    grid-area: name;
+    display: none;
+}
+#info a{
+    color: black;
+}
+#headerImageContainer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+header img{
+    grid-area: image;
+    min-height: 80px;
+    height: 20vw;
+    max-height: 100px;
+}
+#linkBar{
+    grid-area: links;
+    display: flex;
+    align-content: center;
+    justify-content: space-evenly;
+    font-family: skautBold;
+    flex-wrap: wrap;
+}
+#linkBar a{
+    color: #214381;
+    font-size: 1rem;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 0px 10px;
+}
+#linkBar a:hover{
+    color: #3779ba;
+}
+#linkBar a:active{
+    color: #f7b000;
+}
+
+#headerImg{
+    position: relative;
+}
+#headerImg::after{
+    content: "Přidej se hned k nám!!!";
+    color: #f7b000;
+    position: absolute;
+    top: clamp(15px, 5vw, 30px);
+    left: 0;
+    right: 0;
+    font-size: clamp(20px, 7vw, 70px);
+    font-family: skaut;
+    font-weight: bold;
+    text-align: center;
+}
+#headerImg img{
+    width: 100vw;
+    min-height: 80px;
+    height: 20vw;
+    max-height: 150px;
+    filter: brightness(0.4);
+    overflow: hidden;
+    object-fit: cover;
+    object-position: center;
+}
+
+#beReady{
+    font-family: skaut;
+}
+#beReadyText{
+    width: 60vw;
+    margin: 5vw;
+    margin-top: 30px;
+    font-size: 20px;
+}
+#beReady h1{
+    margin-top: 50px;
+    text-align: center;
+}
+
+#timeContainer{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.timeChild{
+    color: #214381;
+    border: 2px solid #f7b000;
+    border-radius: 20px;
+    text-align: center;
+    padding: 10px;
+    margin: 0 6vw;
+    margin-top: 20px;
+}
+.timeChild h2{
+    font-family: skautBold;
+    padding-bottom: 10px;
+}
+.timeChild p{
+    color: black;
+    font-family: skaut;
+}
+
+@media screen and (max-width: 1024px) {
+    #info p{
+        margin: 5px;
+        font-size: 15px;
+    }
+
+}
+@media screen and (max-width: 420px){
+    header{
+        grid-template-columns: 1fr;
+        grid-template-rows: 60px 40px;
+        grid-template-areas: 
+        "info info"
+        "links links";
+    }
+    #headerImageContainer{
+        display: none;
+    }
+    #time{
+        display: none;
+    }
+    #info #name{
+        margin-top: 20px;
+        font-size: 30px;
+        font-family: skautBold;
+        text-align: center;
+        display: block;
+    }
 }
 
 @font-face {
-  font-family: 'skaut';
-  src: url(fonts/quickSand/Quicksand-Bold.ttf);
-  font-weight: bold;
-  font-style: normal;
+    font-family: 'skaut';
+    src: url(./fonts/quickSand/Quicksand-Medium.ttf);
+    font-weight: normal;
+    font-style: normal;
 }
 @font-face {
-  font-family: 'skaut';
-  src: url(fonts/quickSand/Quicksand-Medium.ttf);
-  font-weight: normal;
-  font-style: normal;
+    font-family: 'skaut';
+    src: url(./fonts/quickSand/Quicksand-Bold.ttf);
+    font-weight: bold;
+    font-style: normal;
 }
 @font-face {
-	font-family: 'skautbold';
+    font-family: 'skautbold';
 	src: url('https://cdn.skauting.cz/fonts/skaut-bold-webfont.eot');
 	src: url('https://cdn.skauting.cz/fonts/skaut-bold-webfont.eot? #iefix') format('embedded-opentype');
 	src: url('https://cdn.skauting.cz/fonts/skaut-bold-webfont.woff') format('woff'),
@@ -328,64 +191,4 @@ th {
 	url('https://cdn.skauting.cz/fonts/TheMix_LT_700.svg#themix') format('svg');
 	font-weight: 700;
 	font-style: normal;
-}
-
-@media screen and (max-width: 900px){
-  #startOf{
-    margin-bottom: 0px;
-  }
-  #ASHolder{
-    width: 100%;
-  }
-  #antoninSvojsik{
-    height: 250px;
-  }
-  #handsContainer{
-    display: none;
-  }
-}
-@media screen and (max-width: 720px){
-  #imageButton{
-    position: absolute;
-    left: 50%;
-    top: 80%;
-    transform: translate(-50%, 0%);
-  }
-  #welcomeMessage{
-    top:50%;
-  }
-
-  #startOf{
-    width: 70%;
-  }
-  #skautVsPioneer{
-    width: 70%;
-  }
-
-  #CTSSeparator{
-    width: calc(100% - 50px);
-  }
-  .timeSeparator{
-    width: calc(100% - 100px);
-  }
-}
-@media screen and (max-width: 400px){
-  #welcomeMessage{
-    top: calc(50% + 10px);
-    left: 5px;
-  }
-  #linkBar a{
-    font-size: 15px;
-  }
-  #underLinkBar a{
-    font-size: 15px;
-  }
-  #imageButton{
-    width: 80px;
-    top: 84%;
-  }
-  #comeToUs{
-    margin: 50px;
-    width: 100%;
-  }
 }

@@ -4,102 +4,42 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Skaut Rýmařov</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="icon" type="image/x-icon" href="./images/favicon.ico">
 </head>
 <body>
-    <div id="imageHolder">
-        <div id="navBar">
-            <div id="logoHolder">
-                <img id="logo" src="images/skautRy.png">
+    <header>
+        <div id="info">
+            <p id="time">Každé úterý 16:00 - 18:00 | <a href="https://mapy.com/s/jufuzepazo" target="_blank">Na Stráni, Rýmařov</a></p>
+            <p id="name">Skaut Rýmařov</p>
+        </div>
+        <div id="headerImageContainer">
+            <img src="./images/skautRy.png" alt="logoSkautRymarov">
+        </div>
+        <div id="linkBar">
+            <a href="https://www.facebook.com/SkautRymarov/" target="_blank">Facebook</a>
+            <a href="https://www.instagram.com/skauti_rymarov/" target="_blank">Instagram</a>
+            <a href="https://www.skaut.cz/oddil/14675/" target="_blank">Skaut.cz</a>
+        </div>
+    </header>
+    <div id="headerImg">
+        <img src="./images/DSC_0399edited2.jpeg" alt="headerImage">
+    </div>
+    <div id="beReady">
+        <p id="beReadyText"><b>"Buď připraven!"</b>, tak zní heslo skautů.
+            Ovšem, jsi ty připravený na vlnu zážítků?
+            Pokud ano, neboj se za námi přijít podívat a seznámit se.</p>
+        <h1>Konaní zchůzek:</h1>
+        <div id="timeContainer">
+            <div id="normal" class="timeChild">
+                <h2>Děti od 7 do 18 let:</h2>
+                <p>Úterý 16:00 - 18:00</p>
             </div>
-            <hr id="barSeparator">
-            <div id="linkBar">
-                <a href="https://www.facebook.com/SkautRymarov/">Facebook</a>
-                <a href="https://www.instagram.com/skauti_rymarov/">Instagram</a>
-                <a href="https://www.skaut.cz/oddil/14675/">Skaut.cz</a>
-            </div>
-            <div id="underLinkBar">
-                <a href="gallery/">Galerie</a>
-                <a onclick="document.getElementById('info').scrollIntoView({ behavior: 'smooth' })">Info</a>
+            <div id="young" class="timeChild">
+                <h2>Děti od 5 do 7 let:</h2>
+                <p>Pátek xx:xx - xx:xx</p>
             </div>
         </div>
-        <div id="imageContainer">
-            <img src="images/DSC_0399edited2.jpeg">
-        </div>
-        <div>
-            <p id="welcomeMessage">
-                Výtejte na naši neoficiální skautské stránce, <br>
-                můžete zde nahlédnout do života skautů z Rýmařova a <br>
-                zjistit co všechno skauting zahrnuje, také je možné <br>
-                si zjistit kdy a kde je navštívit a po případě se i přidat k družině a zahájit život skauta.
-            </p>
-            <button id="imageButton" onclick="document.getElementById('comeToUsTable').scrollIntoView({ behavior: 'smooth' })">Zůčastnit se!</button>
-        </div>
-    </div>
-
-    <div id="startOfContainer">
-        <div id="startOf">
-            <p class="textHeader">Kdy a jak se dostal k nám do ČR?</p>
-            <p class="regularText">
-                - První nápad o skautingu ve světě přinesl britský generál Robert Baden-Powell,
-                1907 uspořádal tábor na ostrově Brownsea a v následujícím roce vydal knihu: <i>Scouting for boys</i> (skauting pro kluky).<br>
-                - 1911 středoškolák Antonín Benjamin Svojsík odjel do Anglie studovat koncept skautingu,
-                stejně jako Robert, tak následující rok vydal knihu nesoucí název: <i>Základy junáctví</i>, a
-                uspořádal první skautský tábor u hradu Lipnice. Díky knize dodnes přezdíváme českému skautingu "junák".
-            </p>
-        </div>
-        <div id="ASHolder">
-            <img src="images/antoninSvojsik.jpg" id="antoninSvojsik">
-        </div>
-    </div>
-    <div id="skautVsPioneerContainer">
-        <div id="handsContainer">
-            <img id="hands" src="images/pozdrav.png">
-        </div>
-        <div id="skautVsPioneer">
-            <p class="textHeader">A jak se liší pijonýři oproti skautům?</p>
-            <p class="regularText">
-                Skauti a pijonýři jsou velmi odlišné skupiny. Mezitím co skauti jsou politicky nestranní,
-                tak pijonýři byli jako příprava do KSČ. Skauti také donášeli za 2. světové války dopisy
-                a byli naháněni gestapem a zakázaní komunisty i nacisty. Zajímaé je že byl 3x zakázán a 
-                následně 3x obnoven i přes sílu totalitních režimů.
-            </p>
-        </div>
-    </div>
-    <div style="display: flex; justify-content: center; margin-top: 100px;">
-        <p id="comeToUsHeader"><b style="font-family: 'themix';">Přidej se k nám co nejdříve!!</b><br> (pro vice informací přejeďtě přes políčka)</p>
-    </div>
-    <div style="display: flex; justify-content: center;">
-        <table id="comeToUsTable">
-            <thead>
-                <tr>
-                    <th>Skupina (od - do, let)</th>
-                    <th>den</th>
-                    <th>od - do</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr>
-                    <td id="benja">Benjamínci (6-10)</td>
-                    <td>pátek</td>
-                    <td>16:00 - 18:00</td>
-                </tr>
-                <tr>
-                    <td id="skaut">Skauti/Skautky (10-15)</td>
-                    <td>pondělí</td>
-                    <td>16:00 - 18:00</td>
-                </tr>
-            </tbody>
-        </table>
-    </div>
-
-    <hr id="infoSeparator">
-    <div id="info">
-        <h4>Informace:</h4>
-        <p>Poloha chaty: xxx</p>
-        <p>Vedouci: Sabina xxx - tel. xxx</p>
-        <p>Vedouci: Lenka xxx - tel. xxx</p>
     </div>
 </body>
-<script src="script.js"></script>
 </html>
